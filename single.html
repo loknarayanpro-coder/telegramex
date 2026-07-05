@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telegram Web Clone</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Stylesheet (inlined) -->
+  
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== MAIN APP WRAPPER ===================== -->
+  <div class="app">
+
+    <!-- ===================== LEFT SIDEBAR ===================== -->
+    <aside class="sidebar">
+
+      <!-- Sidebar Header: Logo + Icons -->
+      <header class="sidebar-header">
+        <div class="logo-area">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram Logo" class="telegram-logo" />
+          <span class="app-title">Telegram</span>
+        </div>
+        <div class="header-icons">
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </div>
+      </header>
+
+      <!-- Search Bar -->
+      <div class="search-bar">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="search-input" placeholder="Search" />
+      </div>
+
+      <!-- Scrollable Chat List -->
+      <ul class="chat-list" id="chat-list"></ul>
+    </aside>
+
+    <!-- ===================== RIGHT CHAT WINDOW ===================== -->
+    <main class="chat-window">
+
+      <!-- Top Navigation Bar -->
+      <header class="chat-topbar">
+        <div class="chat-user-info">
+          <img id="topbar-avatar" src="https://i.pravatar.cc/100?img=12" alt="John" class="topbar-avatar" />
+          <div class="topbar-text">
+            <span id="topbar-name" class="topbar-name">John</span>
+            <span id="topbar-status" class="topbar-status">online</span>
+          </div>
+        </div>
+
+        <div class="topbar-icons">
+          <i class="fa-solid fa-magnifying-glass" title="Search"></i>
+          <i class="fa-solid fa-phone" title="Call"></i>
+          <i class="fa-solid fa-ellipsis-vertical" title="More"></i>
+        </div>
+      </header>
+
+      <!-- Chat Messages Area -->
+      <section class="chat-messages" id="chat-messages"></section>
+
+      <!-- Bottom Input Area -->
+      <footer class="chat-input-area">
+        <i class="fa-regular fa-face-smile input-icon" title="Emoji"></i>
+        <i class="fa-solid fa-paperclip input-icon" title="Attachment"></i>
+
+        <input type="text" id="message-input" class="message-input" placeholder="Write a message..." />
+
+        <i id="send-button" class="fa-solid fa-microphone input-icon mic-icon" title="Voice message"></i>
+      </footer>
+
+    </main>
+
+  </div>
+
+  
+  <script src="script.js"></script>
+</body>
+</html>
